@@ -13,11 +13,9 @@ In my free time I like to play video games, ont only playing video games but als
 
 Current Projects:
 # Wells Journey.
-# Work Project.
+# 
 
 Learning projects:
-# Game Art
-# Game Design
 
 ## 🧰 Languages:
 <p align="center">
