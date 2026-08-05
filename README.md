@@ -12,11 +12,12 @@ In my free time I like to play video games, ont only playing video games but als
 </p>
 
 Current Projects:
-# Wells Journey.
-# 
+# kamuyKamuy.
+# Gamedev course.
 
 Learning projects:
-
+# Aesprite
+# Gimp 
 ## 🧰 Languages:
 <p align="center">
     <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Logo_C_sharp.svg" alt="C#" height="40" style="vertical-align:top; margin🔢px">
