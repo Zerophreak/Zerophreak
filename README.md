@@ -18,7 +18,8 @@ Current Projects:
 
 Learning projects:
 # Aesprite
-# Gimp 
+# Blender 
+
 ## 🧰 Languages:
 <p align="center">
     <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Logo_C_sharp.svg" alt="C#" height="40" style="vertical-align:top; margin🔢px">
